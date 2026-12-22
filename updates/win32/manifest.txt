@@ -1,12 +1,12 @@
-version=0.7.7.2.139
+version=0.7.7.2.148
 format=gcup
 file=update.gcup
-size=34303055
-sha256=3c44beeb61219498dc82e0959960fe176b58b8ae3704194334565da4a5d6b087
-sig=bG3MysLgMtT1nv411a7tP5A7tdOoAsZAmvUZ4HN/Q0aPBQmQvI6qDU1X4t+r73NIYyUrxRtkdoxWZkKJiq4gCA==
+size=34288207
+sha256=5db42ddc81d5a7213f76571c11e26827119b6c3702576c599bc44c510ac9ee1d
+sig=Zk9c0a23CDkZpWg/ihio6frt+aOMwoFC60lECD2ZedrZC9BOYE68mClBLg7wKJaphz6O2cy7ma+tzRS4XH1zBA==
 url=update.gcup
 file.csgo.exe=a51c84253fdf137032b23c668e15d709c8463e511768da4a448a930b86ad996d
-file.csgo_gc/csgo_gc.dll=1f24d89dd6bb20b39a1a3f7ffb36df2bdcbe36d21d471e7c00bdf8da1b7bc4f9
+file.csgo_gc/csgo_gc.dll=17c4d9657d4c2e2d6148264fd6a2a3c543dccf91f046d7b8f932a182a7ad3a5b
 file.csgo/bin/client.dll=1725e88133c1ac58bc93968c9c2422bdf8309ab58afc4087d9e5dfb16217405f
 file.csgo/panorama/code.pbin=bd46e13fac8417afe64f7a2947d12f9c3ab89c325a9b52aa61c43ebe2a29d15f
 file.bin/panorama.dll=10b25d5b7a7183e6505c2bc537f3f6645b7067285d6833b1fac112c1bcf54558
